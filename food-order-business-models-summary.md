@@ -1,0 +1,27 @@
+
+
+| #   | Model                        | Global Examples                             | Egypt/Local Examples                                  | Main Failure Modes                                                                                  |
+| --- | ---------------------------- | ------------------------------------------- | ----------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| 1   | Aggregator + own delivery    | DoorDash, Uber Eats, Deliveroo, Meituan     | Talabat (dominant), Jumia Food (exited)               | Rider cost spiral; never profitable at scale; loses to incumbents with more riders                  |
+| 2   | No-fulfillment marketplace   | Early Just Eat, Early Grubhub               | Early Otlob, Elmenus (original model)                 | Pivoting to delivery and destroying margins; consumer UX gap vs. delivery rivals                    |
+| 3   | Own-delivery platform        | Swiggy, Zomato, Deliveroo                   | Glovo (exited), Carriage (exited), Uber Eats (exited) | Capital intensive; market exits when subsidies dry up; Talabat's anti-competitive defense           |
+| 4   | Cloud kitchen operator       | Kitopi, Rebel Foods, CloudKitchens          | Food Nation, The Food Lab                             | High real estate costs; dependent on delivery platform traffic; brand building is slow              |
+| 5   | Ghost kitchen enabler        | Reef (closed hundreds of locations)         | None confirmed                                        | Wrong infrastructure fit; insufficient order density per location; high fixed costs                 |
+| 6   | Restaurant SaaS / POS        | Toast, Lightspeed                           | Foodics (active, 3x YoY growth)                       | Commoditization; restaurants churn when margins tighten; hard to upsell beyond POS                  |
+| 7   | White-label ordering         | ChowNow, Olo                                | None established                                      | Only works with existing brand pull; restaurants lack marketing sophistication to drive own traffic |
+| 8   | Corporate/group ordering     | ezCater                                     | None (gap in market)                                  | Requires sales-heavy B2B motion; dependent on office culture; COVID wiped category globally         |
+| 9   | Quick commerce / dark stores | Instacart, Blinkit, Gorillas                | Breadfast ($150M ARR), Rabbit                         | Extremely capital intensive; dark store real estate; narrow profitability window                    |
+| 10  | B2B food procurement         | Choco ($1.2B), Pepper                       | None known                                            | Long sales cycles; supplier resistance; requires deep supply chain integrations                     |
+| 11  | Subscription meal kits       | HelloFresh, Blue Apron                      | None                                                  | Brutal churn; cold chain complexity; consumer fatigue; very high CAC                                |
+| 12  | Catering platforms           | ezCater (doubles here)                      | Informal/fragmented                                   | Lumpy revenue; hard to standardize quality; no digital incumbent to displace                        |
+| 13  | Hybrid models                | Zomato + Blinkit, Talabat Go + Talabat Mart | Talabat (runs both delivery and marketplace tiers)    | Operational complexity of running two models; cross-subsidization masks unit economics              |
+
+**Egypt is one of the last markets where a no-fulfillment food ordering platform can win, and the window is open now.**
+
+The case rests on four structural facts. First, 60–70% of Cairo restaurants already run their own delivery riders — so a platform doesn't need to provide logistics to be useful. Second, 93–95% of all food delivery orders are still placed by phone, meaning the digital opportunity is almost entirely untapped. Third, Talabat charges 20–25% commission for what amounts to customer acquisition only — a no-fulfillment platform at 8–10% saves restaurants EGP 90,000+/month. Fourth, every international competitor that tried to challenge Talabat with own-delivery (Uber Eats, Glovo, Carriage, Jumia Food) failed — removing the threat of a well-funded logistics rival emerging.
+
+The historical blueprint is Just Eat (UK) and Grubhub (US) — both achieved 40–50% EBITDA margins on 10–14% commissions before destroying themselves by pivoting to delivery. Egypt's conditions today mirror early-2000s UK and US more than any other living market.
+
+The recommended path is: launch in one Cairo neighborhood (Maadi suggested), target 30 restaurants with own riders and high phone-order volume, budget $15–25K for a white-label MVP with Paymob integration, position as a complement to phone orders rather than a Talabat replacement, and layer in a corporate B2B vertical early as a parallel revenue stream.
+
+The three things that kill it: not enough restaurant density in the launch neighborhood, failing to solve COD commission collection, and provoking Talabat into a direct competitive response before achieving critical mass.

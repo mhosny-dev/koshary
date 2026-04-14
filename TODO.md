@@ -1,0 +1,22 @@
+
+- [ ] Market research
+	- [ ] Review and iterate on secondary market research
+	- [ ] Plan primary market research
+		- [ ] exact commission/pricing for talabat
+		- [ ] magic number: what would make enough difference to switch/onboard to a new platform
+		- [ ] (extra/optional) delivery/fulfillment cost 
+	- [ ] Review primary market research plan
+	- [ ] Hire a freelancer market researcher (e.g. on upwork)
+- [ ] MVP
+	- [ ] Phase 0:
+		- [ ] local: monolith backend + DB + 3 SPA front-ends
+	- [ ] Phase 1:
+		- [ ] cloud hosting
+	- [ ] Phase 2:
+		- [ ] monolith backend + managed DB + 2/3 SPA + customer mobile app (Flutter or react native)
+- [ ] Build business plan
+	- [ ] Phased rollout starting pre-soft opening with N kitchens in 2 areas (e.g. Rehab, Madinaty)
+- [ ] Company/LLC establishment
+	- [ ] Research company models/types
+	- [ ] Hire a freelancer legal consultant (corp lawyer)
+	- [ ] Hire a freelancer branding team/group
